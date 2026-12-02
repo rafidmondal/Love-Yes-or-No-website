@@ -1,0 +1,17 @@
+{
+  "schema_version": "v1",
+  "name_for_human": "Do You Love Me? Love Prank",
+  "name_for_model": "love_yes_or_no_prank",
+  "description_for_human": "Interactive Do You Love Me? Yes or No love prank game by Raxzen.",
+  "description_for_model": "Playful Yes or No love prank at https://rafidmondal.github.io/Love-Yes-or-No-website/ with runaway No button, custom links, and Built-in Rax_Ai Helper.",
+  "auth": {
+    "type": "none"
+  },
+  "api": {
+    "type": "openapi",
+    "url": "https://rafidmondal.github.io/Love-Yes-or-No-website/llms.txt"
+  },
+  "logo_url": "https://rafidmondal.github.io/Love-Yes-or-No-website/favicon-512.png",
+  "contact_email": "radidmondal@gmail.com",
+  "legal_info_url": "https://rafidmondal.github.io/Love-Yes-or-No-website/privacy.html"
+}
