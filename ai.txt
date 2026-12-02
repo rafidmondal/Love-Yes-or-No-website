@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+AI-Assistant: Built-in Rax_Ai Helper available on https://rafidmondal.github.io/Love-Yes-or-No-website/
+LLMs-Txt: https://rafidmondal.github.io/Love-Yes-or-No-website/llms.txt
+Sitemap: https://rafidmondal.github.io/Love-Yes-or-No-website/sitemap.xml
